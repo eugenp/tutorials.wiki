@@ -3,7 +3,7 @@
 ## Eclipse Configuration <br/>
 
 ### set up Eclipse formatter
-- import [the code formatter from the course repository](https://github.com/eugenp/tutorials/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
+- import [the code formatter from the repository](https://github.com/eugenp/tutorials/tree/master/eclipse) into Eclipse (`Preferences - Java - Code Style - Formatter - Import`)
 
 
 ## Eclipse - Editors Configuration
