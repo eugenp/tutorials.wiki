@@ -1,1 +1,1 @@
-r
+Welcome to the tutorials wiki!
